@@ -1,0 +1,27 @@
+{
+  "name": "tracker-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main/index.js",
+  "description": "Electron desktop agent for Habit Tracker",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {
+    "active-win": "^9.0.0",
+    "electron-store": "^10.1.0",
+    "systeminformation": "^5.27.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "@types/node": "^24.0.0",
+    "autoprefixer": "^10.5.0",
+    "electron": "^37.2.0",
+    "electron-vite": "^3.1.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5.8.3"
+  }
+}

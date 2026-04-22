@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Geist";
+  src: url("../../assets/font/Geist-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("../../assets/font/Geist-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("../../assets/font/Geist-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("../../assets/font/Geist-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist";
+  src: url("../../assets/font/Geist-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Geist", Arial, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: "Geist", Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    min-height: 100%;
+    font-family: "Geist", Arial, sans-serif;
+    background:
+      radial-gradient(circle at top left, rgba(244, 63, 94, 0.09), transparent 24%),
+      radial-gradient(circle at right center, rgba(132, 204, 22, 0.12), transparent 20%),
+      linear-gradient(180deg, #fafaf9 0%, #eef2e9 100%);
+    color: #111827;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    border: 0;
+    cursor: pointer;
+  }
+
+  #app {
+    min-height: 100vh;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.45);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-[30px] border border-white/70 bg-white/85 shadow-[0_24px_80px_rgba(15,23,42,0.08)] backdrop-blur;
+  }
+
+  .soft-card {
+    @apply rounded-[26px] border border-slate-200/70 bg-slate-50/90 shadow-sm;
+  }
+
+  .pill-label {
+    @apply inline-flex items-center rounded-full border border-lime-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-lime-700;
+  }
+
+  .primary-action {
+    @apply inline-flex min-h-12 items-center justify-center rounded-2xl bg-linear-to-r from-lime-400 to-lime-500 px-5 text-sm font-bold text-slate-950 shadow-[0_16px_40px_rgba(132,204,22,0.30)] transition hover:-translate-y-0.5 disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-70;
+  }
+
+  .secondary-action {
+    @apply inline-flex min-h-12 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:bg-slate-50 disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-70;
+  }
+
+  .danger-action {
+    @apply inline-flex min-h-12 items-center justify-center rounded-2xl bg-rose-50 px-5 text-sm font-semibold text-rose-600 transition hover:-translate-y-0.5 hover:bg-rose-100 disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-70;
+  }
+}
